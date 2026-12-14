@@ -2,8 +2,8 @@ export const site = {
   name: 'Dangiškos Gėlės',
   city: 'Kėdainiai',
   address: 'Skongalio g. 1A, Kėdainiai',
-  phone: '+37060663511',
-  phoneDisplay: '+370 606 63511',
+  phone: '+37061440092',
+  phoneDisplay: '+370 614 400 92',
   services: ['Gedulo vainikai', 'Gedulo puokštės', 'Gedulo kompozicijos', 'Individualūs užsakymai'],
 }
 
